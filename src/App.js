@@ -6,6 +6,8 @@ function App() {
     <div className="App">
       <header className="App-header">
         <img src={logo} className="App-logo" alt="logo" />
+        <h1>22200029 고혁빈 9/30 실습</h1>
+        <br></br>
         <p>
           Edit <code>src/App.js</code> and save to reload.
         </p>
